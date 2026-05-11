@@ -1,0 +1,12 @@
+[ {
+  "id" : "424b14fc-c1ac-4edf-88c3-85ad4e4a0fb4",
+  "animalId" : "animal-panda-001",
+  "activityPattern" : "白天活动规律",
+  "socialBehavior" : "喜欢群居",
+  "preferredEnvironment" : "温暖的地方",
+  "sleepingHabits" : "每天睡觉16小时左右",
+  "specialNeeds" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:28:51.6917837",
+  "updatedAt" : "2026-05-11T20:28:51.6917837"
+} ]

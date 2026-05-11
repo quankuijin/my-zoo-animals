@@ -14,7 +14,9 @@ const routes = [
     meta: { requiresAuth: true },
     redirect: () => {
       const authStore = useAuthStore()
-      return authStore.hasRole('ADMIN') ? '/dashboard' : '/users'
+      if (authStore.hasRole('ADMIN')) return '/dashboard'
+      if (authStore.hasRole('TOUR_GUIDER')) return '/animals'
+      return '/users'
     },
     children: [
       {
@@ -40,6 +42,12 @@ const routes = [
         name: 'Permissions',
         component: () => import('@/views/Permissions.vue'),
         meta: { title: '权限管理', icon: '🔐', permission: 'PERMISSION_LIST', roles: ['ADMIN'] }
+      },
+      {
+        path: 'animals',
+        name: 'Animals',
+        component: () => import('@/views/Animals.vue'),
+        meta: { title: '动物管理', icon: '🦁' }
       }
     ]
   }

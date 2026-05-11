@@ -43,7 +43,7 @@
             <div class="user-detail">
               <span class="user-name">{{ authStore.user?.name || '用户' }}</span>
               <span class="user-role">
-                {{ authStore.roles.includes('ADMIN') ? '系统管理员' : '饲养员' }}
+                {{ getUserRoleName() }}
               </span>
             </div>
           </div>
@@ -68,6 +68,7 @@ const authStore = useAuthStore()
 
 const allMenuItems = [
   { path: '/dashboard', title: '首页概览', icon: '🏠', permission: null, roles: ['ADMIN'] },
+  { path: '/animals', title: '动物管理', icon: '🦁', permission: null },
   { path: '/users', title: '用户管理', icon: '👥', permission: 'USER_LIST' },
   { path: '/roles', title: '角色管理', icon: '🎭', permission: 'ROLE_LIST', roles: ['ADMIN'] },
   { path: '/permissions', title: '权限管理', icon: '🔐', permission: 'PERMISSION_LIST', roles: ['ADMIN'] }
@@ -91,6 +92,13 @@ const currentTitle = computed(() => {
   const matched = route.matched[route.matched.length - 1]
   return matched?.meta?.title || '首页'
 })
+
+const getUserRoleName = () => {
+  if (authStore.hasRole('ADMIN')) return '系统管理员'
+  if (authStore.hasRole('KEEPER')) return '饲养员'
+  if (authStore.hasRole('TOUR_GUIDER')) return '导游'
+  return '用户'
+}
 
 const handleLogout = async () => {
   authStore.logout()

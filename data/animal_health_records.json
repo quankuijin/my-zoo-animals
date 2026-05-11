@@ -1,0 +1,122 @@
+[ {
+  "id" : "cde31594-d13e-4963-b635-3c90cace98cd",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-10",
+  "healthStatus" : "健康",
+  "symptoms" : "很活跃",
+  "treatment" : "无",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:29:24.5356554",
+  "updatedAt" : "2026-05-11T20:29:24.5356554"
+}, {
+  "id" : "14cd6a98-35df-46b5-ae7b-48ddfa57b68f",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-09",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:29:45.3029954",
+  "updatedAt" : "2026-05-11T20:29:45.3029954"
+}, {
+  "id" : "72518e60-b906-4b5f-8165-bbf3ae54e4aa",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-08",
+  "healthStatus" : "治疗中",
+  "symptoms" : "感冒",
+  "treatment" : "注射感冒药",
+  "veterinarian" : "兽医A",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:30:22.4054295",
+  "updatedAt" : "2026-05-11T20:30:22.4054295"
+}, {
+  "id" : "c4ca4510-8ed8-4564-87ea-81ef0f3c2206",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-01",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:31:59.8017678",
+  "updatedAt" : "2026-05-11T20:31:59.8017678"
+}, {
+  "id" : "1dae269e-807d-4026-8a76-60f5dae2785c",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-02",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:32:07.2300813",
+  "updatedAt" : "2026-05-11T20:32:07.2300813"
+}, {
+  "id" : "d7218a35-0115-4186-8b7d-fd9a37e4a0cb",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-03",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:32:14.5532453",
+  "updatedAt" : "2026-05-11T20:32:14.5532453"
+}, {
+  "id" : "2b5c571d-d9b0-4b15-b3d7-f960f038d340",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-04",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:32:21.6095922",
+  "updatedAt" : "2026-05-11T20:32:21.6095922"
+}, {
+  "id" : "a140a6c0-58a5-4f45-ae02-2d2a5364d3b7",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-05",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:32:29.0013348",
+  "updatedAt" : "2026-05-11T20:32:29.0013348"
+}, {
+  "id" : "3fd75642-4b7c-45b6-9346-67c075f688d0",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-06",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:32:37.6917826",
+  "updatedAt" : "2026-05-11T20:32:37.6917826"
+}, {
+  "id" : "3ab6e0aa-911f-45fc-a4ce-e2143be5eca4",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-07",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:37:17.6216098",
+  "updatedAt" : "2026-05-11T20:38:43.0428898"
+}, {
+  "id" : "efa70dd4-6092-4fe1-941f-2041f62556ff",
+  "animalId" : "animal-panda-001",
+  "recordDate" : "2026-05-11",
+  "healthStatus" : "健康",
+  "symptoms" : "",
+  "treatment" : "",
+  "veterinarian" : "",
+  "notes" : "",
+  "createdAt" : "2026-05-11T20:37:45.0636943",
+  "updatedAt" : "2026-05-11T20:37:45.0647103"
+} ]
